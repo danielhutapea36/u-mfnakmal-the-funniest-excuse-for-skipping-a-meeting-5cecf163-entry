@@ -21,7 +21,13 @@ breath — a flat report of the failure, no padding, the sharp last
 words "called it stand-up" landing at the end; (5) it feels fresh —
 the joke is not "meetings are boring" as a recycled gag but the
 specific indignity of a robot diligently attending a meeting that
-already ended without it, then filing the paperwork anyway. At 113
+already ended without it, then filing the paperwork anyway. The
+core of the joke is bureaucratic diligence: the robot treats a
+scheduling failure the way a good employee treats a late memo — by
+doing the thing anyway, alone, and reporting it as done. That is
+why the server room matters and not an office: it is the one room
+where a robot standing up alone is both literally true and
+completely pointless, which is the whole excuse. At 113
 characters it stays inside the 140-character gate, and a shorter
 text wins an exact tie on Judge win rate.
 
